@@ -110,7 +110,7 @@ flowchart TD
 ### Клонирование репозитория
 
 ```bash
-git clone https://github.com/m2101119/DE-hw1.git
+git clone https://github.com/nasquirrelo/DE-hw1.git
 cd DE-hw1
 ```
 
