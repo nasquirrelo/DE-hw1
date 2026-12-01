@@ -220,3 +220,5 @@ docker compose down
 4  repudiandae veniam quaerat sunt sed\nalias aut...  
 
 ```
+### Скриншот результата выполнения ETL
+<img width="1333" height="430" alt="image" src="https://github.com/user-attachments/assets/855c1234-622f-4783-8451-d1b6fe6adece" />
