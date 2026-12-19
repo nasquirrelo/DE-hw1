@@ -1,0 +1,16 @@
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:27:07+00:00/task_id=load_raw/attempt=1.log:[2026-12-19T17:27:20.534+0000] {logging_mixin.py:190} INFO - New RAW rows: 0
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:27:07+00:00/task_id=validate/attempt=1.log:[2026-12-19T17:27:17.540+0000] {logging_mixin.py:190} INFO - Data quality checks passed: 50 records
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:27:07+00:00/task_id=transform_to_ods/attempt=1.log:[2026-12-19T17:27:23.546+0000] {logging_mixin.py:190} INFO - New ODS rows: 0
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:27:07+00:00/task_id=transform_to_ods/attempt=1.log:[2026-12-19T17:27:23.547+0000] {logging_mixin.py:190} INFO - Batch batch_001 processed: 50 rows
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:27:07+00:00/task_id=extract/attempt=1.log:[2026-12-19T17:27:13.378+0000] {logging_mixin.py:190} INFO - Extracted 50 records from batch_001
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=dq_bad/task_id=extract/attempt=1.log:[2026-12-19T17:29:48.667+0000] {logging_mixin.py:190} INFO - Extracted 1 records from batch_bad
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:20:35+00:00/task_id=load_raw/attempt=1.log:[2026-12-19T17:20:47.837+0000] {logging_mixin.py:190} INFO - New RAW rows: 50
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:20:35+00:00/task_id=validate/attempt=1.log:[2026-12-19T17:20:45.035+0000] {logging_mixin.py:190} INFO - Data quality checks passed: 50 records
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:20:35+00:00/task_id=transform_to_ods/attempt=1.log:[2026-12-19T17:20:51.033+0000] {logging_mixin.py:190} INFO - New ODS rows: 50
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:20:35+00:00/task_id=transform_to_ods/attempt=1.log:[2026-12-19T17:20:51.035+0000] {logging_mixin.py:190} INFO - Batch batch_001 processed: 50 rows
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:20:35+00:00/task_id=extract/attempt=1.log:[2026-12-19T17:20:41.776+0000] {logging_mixin.py:190} INFO - Extracted 50 records from batch_001
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:23:55+00:00/task_id=load_raw/attempt=1.log:[2026-12-19T17:24:09.078+0000] {logging_mixin.py:190} INFO - New RAW rows: 50
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:23:55+00:00/task_id=validate/attempt=1.log:[2026-12-19T17:24:05.032+0000] {logging_mixin.py:190} INFO - Data quality checks passed: 50 records
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:23:55+00:00/task_id=transform_to_ods/attempt=1.log:[2026-12-19T17:24:12.126+0000] {logging_mixin.py:190} INFO - New ODS rows: 50
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:23:55+00:00/task_id=transform_to_ods/attempt=1.log:[2026-12-19T17:24:12.127+0000] {logging_mixin.py:190} INFO - Batch batch_002 processed: 50 rows
+/opt/airflow/logs/dag_id=posts_pipeline/run_id=manual__2026-12-19T17:23:55+00:00/task_id=extract/attempt=1.log:[2026-12-19T17:24:01.754+0000] {logging_mixin.py:190} INFO - Extracted 50 records from batch_002

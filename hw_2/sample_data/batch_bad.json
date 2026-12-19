@@ -1,0 +1,8 @@
+[
+    {
+        "userId": 1,
+        "id": 101,
+        "title": null,
+        "body": "Test record with missing title"
+    }
+]
